@@ -1,0 +1,79 @@
+# Maven build output
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# npm dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+
+# IDE configuration files
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Database files (if using file-based DB)
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE temp files
+.metals/
+.bloop/
+
+# Gradle
+.gradle/
+build/
+
+# Node version manager
+.nvmrc
+.node-version
